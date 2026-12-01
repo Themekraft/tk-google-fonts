@@ -2,9 +2,9 @@
 Contributors: svenl77, konradS, themekraft
 Tags: fonts, google fonts, webfonts, gdpr, local fonts
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.4-beta.1
+Stable tag: 2.3.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -86,6 +86,10 @@ No. Activating one version deactivates the other.
 4. Select a font with preview in the settings panel
 
 == Changelog ==
+= 2.3.4 - 1 Dec 2026 =
+* Rewrote the plugin description to explain what the free and Pro versions include.
+* Tested up to WordPress 7.2.
+
 = 2.3.3 - 20 Nov 2026 =
 * Security: deleting a font now only removes that font's own folder.
 * The Go Pro page wording now matches the plugin description.
