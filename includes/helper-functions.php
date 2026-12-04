@@ -55,7 +55,7 @@ function tk_google_fonts_enqueue_fonts() {
 
 	// Enquire only the selected fonts.
 	foreach ( $tk_google_fonts_options['selected_fonts'] as $key => $tk_google_font ) {
-		$tk_font_base_url = plugin_dir_url( __FILE__ ) . '/resources/my-fonts/' . $tk_google_font . '/' . $tk_google_font . '.css';
+		$tk_font_base_url = plugin_dir_url( __FILE__ ) . 'resources/my-fonts/' . $tk_google_font . '/' . $tk_google_font . '.css';
 
 		if ( is_ssl() ) {
 			$tk_font_base_url = str_replace( 'http:', 'https:', $tk_font_base_url );
